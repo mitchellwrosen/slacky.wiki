@@ -8,6 +8,7 @@
 **Skip** this tutorial if:
 
 - You know how to `git clone` and `stack build`.
+- You're all out of bubblegum.
 
 -----
 
@@ -84,4 +85,10 @@ Now let's run `slacky`!
     $ stack exec slacky
     Hello, world!
 
-[[Onward|TODO]]
+We can also set up a file-watcher that will recompile our project when anything changes:
+
+    $ stack build --fast --file-watch
+
+Or, for an even faster solution, check out [ghcid](https://github.com/ndmitchell/ghcid).
+
+[[Onward!|02 Making an HTTP GET]]
