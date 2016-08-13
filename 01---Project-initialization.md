@@ -62,13 +62,13 @@ This is a metadata file that contains information about where to locate our proj
         dependencies:
           - slacky
 
-This is our project definition file, that defines a _library_ and _executable_ component. 
+This is our project definition file that defines a _library_ and _executable_ component. 
 
 Both components have all warnings turned on (`ghc-options: -Wall`) and depend on `base` (`dependencies: [base]`), so we've pulled those fields out to the top level.
 
-Our library is located in `src/`, which doesn't exist yet.
+Our library's modules are located in `src/`, which doesn't exist yet.
 
-Our main application is called `slacky`, located at `app/Main.hs`. It depends on the library component of _this_ project (`dependencies: [slacky]`), and is compiled with the threaded runtime.
+Our main application is called `slacky`, located in `app/Main.hs`. It depends on the library component of _this_ project (`dependencies: [slacky]`), and is compiled with the threaded runtime.
 
 -----
 
