@@ -21,4 +21,4 @@ Each lesson will mostly involve you implementing the app from the ground up by c
 
 No peeking at master!
 
-[[Onward|01 - Project initialization]]
+[[Onward!|01 Project initialization]]
