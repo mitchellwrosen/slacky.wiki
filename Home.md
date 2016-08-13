@@ -1,4 +1,4 @@
-Welcome to the unimaginatively-named `slacky` tutorial! `slacky` is an unobtrusive [slack](https://slack.com/)  chat client in the shell. _In_ the shell, I say!
+Welcome to the unimaginatively-named `slacky` tutorial! `slacky` is an unobtrusive [Slack](https://slack.com/)  chat client in the shell. _In_ the shell, I say!
 
 Here is a sample session:
 
