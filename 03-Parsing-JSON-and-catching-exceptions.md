@@ -161,3 +161,7 @@ Then, open up `Main` and attempt to piece what we've got together. Good luck! An
 If you're stuck, contact me via email at my full name (GitHub username) at gmail.com. I'll read and respond to everything.
 
 Then, check out the `03-solution` branch to compare your solution to mine.
+
+-----
+
+Next week, more!
