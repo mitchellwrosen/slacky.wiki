@@ -68,3 +68,7 @@ You can reload your code with `:r`.
 If you're stuck, contact me via email at my full name (GitHub username) at gmail.com. I'll read and respond to everything.
 
 Then, check out the `02-solution` branch to compare your solution to mine.
+
+-----
+
+[[Onward!|03 Parsing JSON and catching exceptions]]
