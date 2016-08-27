@@ -164,4 +164,4 @@ Then, check out the `03-solution` branch to compare your solution to mine.
 
 -----
 
-Next week, more!
+[[Onward!|04 Logging and unlifting monads]]
