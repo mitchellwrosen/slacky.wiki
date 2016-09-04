@@ -154,4 +154,4 @@ Then, check out the `04-solution` branch to compare your solution to mine.
 
 -----
 
-Next week, more!
+[[Onward!|05 Writing a secure WebSocket client]]
